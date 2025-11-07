@@ -1,0 +1,24 @@
+# Pemrograman
+angka1 = 30
+angka2 = 35
+angka3 = 40
+hasil_penjumlahan = (angka1 + angka2 + angka3)
+print (f"hasil penjumlahan dari operasi {angka1} + {angka2} + {angka3} = adalah: {hasil_penjumlahan}")
+
+angka1 = 70
+angka2 = 10
+angka3 = 20
+hasil_pengurangan = (angka1 - angka2 - angka3)
+print (f"hasil pengurangan dari operasi {angka1} - {angka2} -{angka3} = adalah: {hasil_pengurangan}")
+
+angka1 = 80
+angka2 = 2
+angka3 = 15
+hasil_perkalian = (angka1 * angka2 * angka3)
+print (f"hasil perkalian dari operasi {angka1} * {angka2} * {angka3} = adalah: {hasil_perkalian}")
+
+angka1 = 1000
+angka2 = 20
+angka3 = 5
+hasil_pembagian = (angka1 / angka2 / angka3)
+print (f"hasil pembagian dari operasi {angka1} / {angka2} / {angka3} = adalah: {hasil_pembagian}")
